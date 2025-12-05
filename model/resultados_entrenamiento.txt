@@ -1,0 +1,17 @@
+RESULTADOS DEL ENTRENAMIENTO
+==================================================
+
+Dataset: 50 muestras
+Épocas: 3
+Batch size: 1
+Longitud secuencia: 50
+
+RESULTADOS POR ÉPOCA:
+----------------------------------------
+Época 1: Pérdida = 6.799, Precisión = 4.6%
+Época 2: Pérdida = 6.095, Precisión = 3.8%
+Época 3: Pérdida = 5.619, Precisión = 3.8%
+
+Mejora total: 17.4%
+Precisión final: 3.8%
+Parámetros del modelo: 1,077,655
